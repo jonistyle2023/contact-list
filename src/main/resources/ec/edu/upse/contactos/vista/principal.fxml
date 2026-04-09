@@ -5,25 +5,44 @@
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
 
 <AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.upse.contactos.controlador.PrincipalController">
    <children>
-      <Pane layoutY="304.0" prefHeight="96.0" prefWidth="600.0" style="-fx-background-color: #8BB3A9;" />
-      <Pane prefHeight="96.0" prefWidth="600.0" style="-fx-background-color: #8BB3A9;" />
-      <Button fx:id="btn_contactos" contentDisplay="TOP" layoutX="48.0" layoutY="140.0" mnemonicParsing="false" onAction="#acc_irContactos" prefHeight="120.0" prefWidth="104.0" text="Contactos">
+      <Pane layoutY="321.0" prefHeight="79.0" prefWidth="616.0" style="-fx-background-color: #81A6C6;" />
+      <Pane prefHeight="79.0" prefWidth="616.0" style="-fx-background-color: #81A6C6;" />
+      <Button fx:id="btn_contactos" contentDisplay="TOP" layoutX="82.0" layoutY="126.0" mnemonicParsing="false" onAction="#acc_irContactos" prefHeight="148.0" prefWidth="102.0" text="Registro">
+         <font>
+            <Font name="Times New Roman Bold" size="15.0" />
+         </font>
          <graphic>
-            <ImageView fitHeight="106.0" fitWidth="89.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="108.0" fitWidth="104.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../recursos/talk_13023469.png" />
+                  <Image url="@../recursos/registro-en-linea.png" />
                </image>
             </ImageView>
          </graphic>
       </Button>
-      <Button fx:id="btn_telefono" contentDisplay="TOP" layoutX="164.0" layoutY="140.0" mnemonicParsing="false" onAction="#acc_irTelefono" prefHeight="120.0" prefWidth="104.0" text="Teléfono">
+      <Button fx:id="btn_telefono" contentDisplay="TOP" layoutX="246.0" layoutY="126.0" mnemonicParsing="false" onAction="#acc_irTelefono" prefHeight="148.0" prefWidth="102.0" text="Telefonos">
+         <font>
+            <Font name="Times New Roman Bold" size="15.0" />
+         </font>
          <graphic>
-            <ImageView fitHeight="106.0" fitWidth="89.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="108.0" fitWidth="104.0" pickOnBounds="true" preserveRatio="true">
                <image>
                   <Image url="@../recursos/phone_6731493.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btn_listacontactos" contentDisplay="TOP" layoutX="404.0" layoutY="126.0" mnemonicParsing="false" onAction="#acc_irListaContactos" prefHeight="148.0" prefWidth="102.0" text="Contactos">
+         <font>
+            <Font name="Times New Roman Bold" size="15.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="108.0" fitWidth="104.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../recursos/cliente.png" />
                </image>
             </ImageView>
          </graphic>

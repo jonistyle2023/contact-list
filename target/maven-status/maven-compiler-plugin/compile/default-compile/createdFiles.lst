@@ -6,3 +6,4 @@ ec\edu\upse\contactos\controlador\TelefonosController.class
 ec\edu\upse\contactos\modelo\Contacto.class
 ec\edu\upse\contactos\controlador\PrincipalController.class
 ec\edu\upse\contactos\modelo\Telefono.class
+ec\edu\upse\contactos\controlador\ListacontactosController.class

@@ -25,7 +25,7 @@ import javafx.scene.input.KeyCode;
 /**
  * FXML Controller class
  *
- * @author Jaime
+ * @author Jonat
  */
 public class ContactosController implements Initializable {
 
@@ -47,7 +47,6 @@ public class ContactosController implements Initializable {
      */
     @Override
     public void initialize(URL url, ResourceBundle rb) {
-        // TODO
         detectarTecla(txt_cedula,KeyCode.ENTER,txt_nombres);
         detectarTecla(txt_nombres,KeyCode.ENTER,txt_direccion);
         detectarTecla(txt_direccion,KeyCode.ENTER,btn_grabar);
@@ -68,9 +67,8 @@ public class ContactosController implements Initializable {
                 Contacto objContacto = new Contacto(cedula, nombres, direccion);
                 contactosBD.add(objContacto);
                 fun_mensajeInformacion("Se registró con Exito ");
-                //falta limpiar la pantalla
                 fun_limpiarPantalla();
-                //colocar el cursor en txt_cedula
+                //cursor en txt_cedula
                 this.txt_cedula.requestFocus();
 
                 for (Contacto contacto : contactosBD) {
@@ -85,11 +83,8 @@ public class ContactosController implements Initializable {
         /*
         NOMBRE DE LA FUNCIÓN:fun_validar
         DESCRIPCIÓN:VALÍDA QUE LOS CAMPOS DE INGRESO NO SEAN VACIOS, RETORNA FALSO SI NO CUMPLE
-        AUTOR: JAIME OROZCO
+        AUTOR: JONATHAN DAVID
         FECHA DE CREACIÓN:04/08/2025
-        AUTOR MODIFICA: JAIME OROZCO
-        MOTIVO: se agrego un nuevo campo la dirección
-        FECHA DE MODIFICACIÓN:06/04/2026
          */
         try {
             if (this.txt_cedula.getText().trim().isEmpty()) {
@@ -99,11 +94,13 @@ public class ContactosController implements Initializable {
                 return false;
             }
             
-            if (!validarCedulaEcuatoriana(this.txt_cedula.getText().trim())) {
-                fun_mensajeInformacion("La cédula ingresada no es válida o no corresponde a Ecuador");
-                this.txt_cedula.requestFocus();
-                this.chk_validar.setSelected(false);
-                return false;
+            if (this.chk_validar.isSelected()) {
+                if (!validarCedulaEcuatoriana(this.txt_cedula.getText().trim())) {
+                    fun_mensajeInformacion("La cédula ingresada no es válida o no corresponde a Ecuador");
+                    this.txt_cedula.requestFocus();
+                    this.chk_validar.setSelected(false);
+                    return false;
+                }
             }
             
             if (this.txt_nombres.getText().trim().isEmpty()) {
@@ -129,8 +126,9 @@ public class ContactosController implements Initializable {
     }
 
     /**
-     * Valida que una cadena sea una cédula ecuatoriana válida mediante el algoritmo de Módulo 10.
+     * Valída que una cadena sea una cédula ecuatoriana válida mediante el algoritmo de Módulo 10 (1ra Tarea).
      */
+
     private boolean validarCedulaEcuatoriana(String cedula) {
         // Validar longitud y que solo contenga números
         if (cedula == null || cedula.length() != 10 || !cedula.matches("\\d+")) {

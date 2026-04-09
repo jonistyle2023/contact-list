@@ -16,7 +16,7 @@ import javafx.scene.control.Button;
 /**
  * FXML Controller class
  *
- * @author Jaime
+ * @author Jonat
  */
 public class PrincipalController implements Initializable {
 
@@ -24,14 +24,15 @@ public class PrincipalController implements Initializable {
     private Button btn_contactos;
     @FXML
     private Button btn_telefono;
+    @FXML
+    private Button btn_listacontactos;
 
     /**
      * Initializes the controller class.
      */
     @Override
     public void initialize(URL url, ResourceBundle rb) {
-        // TODO
-    }    
+    }
 
     @FXML
     private void acc_irContactos(ActionEvent event) throws IOException {
@@ -40,7 +41,12 @@ public class PrincipalController implements Initializable {
 
     @FXML
     private void acc_irTelefono(ActionEvent event) throws IOException {
-           App.setRoot(DIRVISTAS+"telefonos");
+        App.setRoot(DIRVISTAS+"telefonos");
     }
-    
+
+    @FXML
+    private void acc_irListaContactos(ActionEvent event) throws IOException {
+        App.setRoot(DIRVISTAS+"listacontactos");
+    }
+
 }

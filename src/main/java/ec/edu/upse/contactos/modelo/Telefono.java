@@ -6,7 +6,7 @@ package ec.edu.upse.contactos.modelo;
 
 /**
  *
- * @author Jaime
+ * @author Jonat
  */
 public class Telefono {
     private String operadora;

@@ -11,22 +11,28 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.upse.contactos.controlador.ContactosController">
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.upse.contactos.controlador.ContactosController">
    <children>
-      <Pane layoutY="304.0" prefHeight="96.0" prefWidth="600.0" style="-fx-background-color: #8BB3A9;">
+      <Pane layoutX="-11.0" layoutY="284.0" prefHeight="126.0" prefWidth="641.0" style="-fx-background-color: #AACDDC;">
          <children>
-            <Button fx:id="btn_cerrar" contentDisplay="TOP" layoutX="441.0" layoutY="12.0" mnemonicParsing="false" onAction="#acc_cerrar" prefHeight="73.0" prefWidth="73.0" text="Cerrar">
+            <Button fx:id="btn_cerrar" contentDisplay="TOP" layoutX="500.0" layoutY="9.0" mnemonicParsing="false" onAction="#acc_cerrar" prefHeight="83.0" prefWidth="86.0" text="Cerrar">
+               <font>
+                  <Font name="Times New Roman Bold" size="15.0" />
+               </font>
                <graphic>
-                  <ImageView fitHeight="34.0" fitWidth="62.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fitHeight="50.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
-                        <Image url="@../recursos/phone_6731493.png" />
+                        <Image url="@../recursos/cerrar-sesion.png" />
                      </image>
                   </ImageView>
                </graphic>
             </Button>
-            <Button fx:id="btn_grabar" contentDisplay="TOP" layoutX="354.0" layoutY="12.0" mnemonicParsing="false" onAction="#acc_grabar" prefHeight="73.0" prefWidth="73.0" text="Grabar">
+            <Button fx:id="btn_grabar" contentDisplay="TOP" layoutX="397.0" layoutY="9.0" mnemonicParsing="false" onAction="#acc_grabar" prefHeight="83.0" prefWidth="86.0" text="Grabar">
+               <font>
+                  <Font name="Times New Roman Bold" size="15.0" />
+               </font>
                <graphic>
-                  <ImageView fitHeight="34.0" fitWidth="62.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fitHeight="50.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@../recursos/disco-flexible.png" />
                      </image>
@@ -35,24 +41,24 @@
             </Button>
          </children>
       </Pane>
-      <Label layoutX="99.0" layoutY="57.0" text="CEDULA:">
+      <Label layoutX="102.0" layoutY="60.0" text="CEDULA:">
          <font>
             <Font name="System Bold Italic" size="12.0" />
          </font>
       </Label>
-      <TextField fx:id="txt_cedula" layoutX="166.0" layoutY="53.0" prefHeight="25.0" prefWidth="302.0" />
-      <Label layoutX="99.0" layoutY="94.0" text="NOMBRES:">
+      <TextField fx:id="txt_cedula" layoutX="175.0" layoutY="56.0" prefHeight="25.0" prefWidth="317.0" />
+      <Label layoutX="102.0" layoutY="100.0" text="NOMBRES:">
          <font>
             <Font name="System Bold Italic" size="12.0" />
          </font>
       </Label>
-      <TextField fx:id="txt_nombres" layoutX="166.0" layoutY="90.0" prefHeight="25.0" prefWidth="302.0" />
-      <Label layoutX="94.0" layoutY="131.0" text="DIRECCIÓN:">
+      <TextField fx:id="txt_nombres" layoutX="175.0" layoutY="96.0" prefHeight="25.0" prefWidth="317.0" />
+      <Label layoutX="102.0" layoutY="138.0" text="DIRECCIÓN:">
          <font>
             <Font name="System Bold Italic" size="12.0" />
          </font>
       </Label>
-      <TextArea fx:id="txt_direccion" layoutX="175.0" layoutY="131.0" prefHeight="129.0" prefWidth="294.0" />
-      <CheckBox fx:id="chk_validar" layoutX="495.0" layoutY="57.0" mnemonicParsing="false" text="Validar" />
+      <TextArea fx:id="txt_direccion" layoutX="175.0" layoutY="138.0" prefHeight="126.0" prefWidth="317.0" />
+      <CheckBox fx:id="chk_validar" layoutX="509.0" layoutY="60.0" mnemonicParsing="false" text="Validar" />
    </children>
 </AnchorPane>

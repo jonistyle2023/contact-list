@@ -45,6 +45,14 @@ public class Contacto {
     public void addTelefono(Telefono objtelefono) {
         this.telefonos.add(objtelefono);
     }
-    
-    
+
+
+    public void addTelefonos(Telefono objTelefono) {
+        this.telefonos.add(objTelefono);
+    }
+
+    @Override
+    public String toString() {
+        return this.nombres != null ? this.nombres : "";
+    }
 }

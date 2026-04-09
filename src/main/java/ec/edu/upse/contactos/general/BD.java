@@ -9,7 +9,7 @@ import java.util.ArrayList;
 
 /**
  *
- * @author Jaime
+ * @author Jonat
  */
 public class BD {
     public static ArrayList<Contacto> contactosBD=new ArrayList<Contacto>();

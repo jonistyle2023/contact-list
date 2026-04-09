@@ -10,7 +10,7 @@ import javafx.scene.input.KeyCode;
 
 /**
  *
- * @author Jaime
+ * @author Jonat
  */
 public class Mod_general {
     public static final String DIRVISTAS="/ec/edu/upse/contactos/vista/";
