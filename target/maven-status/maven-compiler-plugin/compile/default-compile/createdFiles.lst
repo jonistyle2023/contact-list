@@ -1,0 +1,8 @@
+ec\edu\upse\contactos\controlador\App.class
+ec\edu\upse\contactos\general\BD.class
+ec\edu\upse\contactos\general\Mod_general.class
+ec\edu\upse\contactos\controlador\ContactosController.class
+ec\edu\upse\contactos\controlador\TelefonosController.class
+ec\edu\upse\contactos\modelo\Contacto.class
+ec\edu\upse\contactos\controlador\PrincipalController.class
+ec\edu\upse\contactos\modelo\Telefono.class
